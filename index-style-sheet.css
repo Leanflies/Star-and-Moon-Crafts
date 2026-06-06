@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "MyFont", sans-serif;
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: "MyFont";
+    src: url("Eternalo.ttf") format("truetype");
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url("Starry\ Background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.titlebox {
+    background-color: rgb(12, 25, 86);
+    padding: 15px 25px;
+    border-radius: 20px;
+    width: fit-content;
+    max-width: 90%;
+    text-align: center;
+    top: 10%;
+    position: fixed;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.title {
+    color: #ebb400;
+    text-align: center;
+    text-shadow: 2px 2px black;
+    font-size: 70px;
+}
+
+.container1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.popup {
+    background: rgb(12, 25, 86);
+    border-radius: 15px;
+    text-align: center;
+    padding: 25px;
+    color: #ebb400;
+    width: 50%;
+    max-width: 1000px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.popuptext{
+    font-size: 35px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+button{
+    color: #ebb400;
+    background-color: rgb(12, 21, 61);
+    outline: none;
+    width: 250px;
+    font-size: 40px;
+    height: 90px;
+    border-radius: 35px;
+}
+
+button:hover{
+    background-color: rgb(12, 25, 61);
+    box-shadow: 0 0 5px #ffd23d, 0 0 25px #ffd23d, 0 0 50px #ffd23d, 0 0 100px #ffd23d, 0 0 200px #ffd23d;
+    transition: ease-in .5s;
+}
+
+footer{
+    position: fixed;
+    bottom: 0px;
+    left: 50%;
+    transform: translate(-50%);
+    height: 100px;
+    background-color: rgb(12, 25, 86);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.footer-links{
+    color: #ebb400;
+    list-style: none;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+.tiktok-link{
+    position: fixed;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+}
+
+.email-link{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.text-link{
+    position: fixed;
+    top: 50%;
+    left: 75%;
+    transform: translate(-50%, -50%);
+}
+
+.page-link{
+    text-decoration: none;
+    color: #ebb400;
+}
+
+@media (min-width: 1440px){
+    .title{
+        font-size: 170px;
+    }
+
+    .popuptext{
+        font-size: 65px;
+    }
+
+    button{
+        width: 450px;
+        font-size: 80px;
+        height: 190px;
+    }
+
+    .footer-links{
+        font-size: 35px;
+    }
+}
